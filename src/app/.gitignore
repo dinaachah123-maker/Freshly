@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# Expo & Metro cache
+.expo/
+dist/
+web-build/
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Environment variables (secret keys)
+.env
+.env*.local
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
